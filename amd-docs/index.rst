@@ -23,10 +23,10 @@ delivering substantial performance gains over CPU‑only baselines on massive,
 sparse datasets common in financial systems.
 
 ThunderGBM is part of the `ROCm-Finance toolkit
-<https://rocm.docs.amd.com/projects/rocm-finance/en/latest/>`__.
+<https://rocm.docs.amd.com/projects/finance/en/latest/>`__.
 
 The ROCm-Finance ThunderGBM source code is hosted on GitHub at
-`<https://github.com/ROCm/ThunderGBM/>`__.
+`<https://github.com/AMD-Ecosystem/thundergbm/>`__.
 
 ROCm-Finance ThunderGBM documentation is organized into the following categories:
 
@@ -44,4 +44,4 @@ ROCm-Finance ThunderGBM documentation is organized into the following categories
 
    .. grid-item-card:: Tutorial
 
-      * `Examples (GitHub) <https://github.com/ROCm/rocm-finance/tree/main/examples/thundergbm>`__
+      * `Examples (GitHub) <https://github.com/AMD-Ecosystem/finance/tree/main/examples/thundergbm>`__
